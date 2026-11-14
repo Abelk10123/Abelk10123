@@ -1,18 +1,19 @@
 # Hi, I’m Abel 👋
 
-- Computer Science student @ University of Nottingham (Third Year)
-- Interests: Tech Sales · Sales Engineering · IT · Software Development · Business Development
+## About Me
+
+- Third-year BSc Computer Science student at the University of Nottingham
+- Software development internship experience in property technology, data validation and REST API integration
+- Interested in Technology Consulting, Solutions Engineering, Pre-Sales, Tech Sales and Business Analysis
+- Building projects that connect software, data and AI with practical customer and business problems
+- Experience in customer-facing roles, technical troubleshooting and communicating information clearly
 
 ## What I Do
-- Build small but effective demo and coursework projects with clear scope and documentation
-- Focus on maintainable code, testing, and incremental improvement
-- Learn tools and concepts that connect technical implementation with business value
-  
-## Achievements
-- Achieved a **2:1 (Second Class)** in first-year Computer Science at the University of Nottingham
-- Completed a Semester Abroad exchange program with the University of Nottingham Ningbo China
-- Partook in HackNotts 25' & 26'
-- Student Ambassador for Computer Science | October 2026 - Present
+
+- Develop applications and prototypes addressing practical user or business requirements
+- Work with Python, SQL, APIs and data visualisation to support analysis and decision-making
+- Explore commercial technology use cases such as CRM workflows, account prioritisation and customer-service automation
+- Focus on usability, clear documentation, testing and explainable recommendations
   
 ## Featured Projects
 
