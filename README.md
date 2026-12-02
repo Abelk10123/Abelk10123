@@ -1,5 +1,10 @@
 # Hi, I’m Abel 👋
 
+## deepdiveintoabelsmind Live site: https://abelk10123.github.io/deepdiveintoabelsmind/
+
+- Personal portfolio website curated to showcase my projects as a Computer Science student at the University of Nottingham looking for technology sales and consulting roles in and around London.
+
+
 ## About Me
 
 - Third-year BSc Computer Science student at the University of Nottingham
